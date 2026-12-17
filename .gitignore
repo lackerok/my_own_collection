@@ -1,0 +1,8 @@
+*.retry
+*.pyc
+__pycache__/
+.ansible/
+.venv/
+collections/
+*.tar.gz
+*-result.txt

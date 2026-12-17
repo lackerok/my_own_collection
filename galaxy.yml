@@ -1,0 +1,29 @@
+---
+namespace: my_own_namespace
+name: yandex_cloud_elk
+version: 1.0.0
+readme: README.md
+
+authors:
+  - lackerok
+
+description: Ansible collection with a custom text file management module and role.
+
+license:
+  - GPL-3.0-or-later
+
+tags:
+  - linux
+  - files
+  - automation
+
+dependencies: {}
+
+repository: https://github.com/lackerok/my_own_collection
+
+build_ignore:
+  - screenshots
+  - REPORT.md
+  - .gitignore
+  - plugins/README.md
+  - dist
